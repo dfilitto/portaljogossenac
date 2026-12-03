@@ -1,5 +1,25 @@
 [
   {
+    "titulo": "CHRONOS",
+    "autor": "danilofilitto",
+    "capa": "https://img.itch.zone/aW1nLzE4MDE2OTQyLnBuZw==/315x250%23c/Xsj2TI.png",
+    "url": "https://danilofilitto.itch.io/chronos",
+    "plataformas": [
+      "desktop"
+    ],
+    "categoria": "Participação na BGS 2024"
+  },
+  {
+    "titulo": "chronos",
+    "autor": "danilofilitto",
+    "capa": "https://itch.io/static/images/itchio-textless-black.svg",
+    "url": "https://danilofilitto.itch.io/chronos",
+    "plataformas": [
+      "desktop"
+    ],
+    "categoria": "Participação na BGS 2026"
+  },
+  {
     "titulo": "JUMPING FARMER",
     "autor": "kacme",
     "capa": "https://img.itch.zone/aW1nLzg0NzM3NTMuanBn/315x250%23c/nzn3zL.jpg",
@@ -9,7 +29,7 @@
       "desktop",
       "web"
     ],
-    "categoria": "Técnico em Jogos Digitais - Turma 1"
+    "categoria": "Técnico em Programação de Jogos Digitais - Turma 1"
   },
   {
     "titulo": "Heavy Meteor Cruhser",
@@ -21,7 +41,7 @@
       "desktop",
       "web"
     ],
-    "categoria": "Técnico em Jogos Digitais - Turma 1"
+    "categoria": "Técnico em Programação de Jogos Digitais - Turma 1"
   },
   {
     "titulo": "Remed-die",
@@ -33,7 +53,7 @@
       "desktop",
       "web"
     ],
-    "categoria": "Técnico em Jogos Digitais - Turma 4"
+    "categoria": "Técnico em Programação de Jogos Digitais - Turma 4"
   },
   {
     "titulo": "Arkana",
@@ -45,7 +65,7 @@
       "desktop",
       "web"
     ],
-    "categoria": "Técnico em Jogos Digitais - Turma 4"
+    "categoria": "Técnico em Programação de Jogos Digitais - Turma 4"
   },
   {
     "titulo": "Super Alex",
@@ -57,7 +77,7 @@
       "desktop",
       "web"
     ],
-    "categoria": "Técnico em Jogos Digitais - Turma 4"
+    "categoria": "Técnico em Programação de Jogos Digitais - Turma 4"
   },
   {
     "titulo": "O Guardião dos Portais",
@@ -69,7 +89,7 @@
       "desktop",
       "web"
     ],
-    "categoria": "Técnico em Jogos Digitais - Turma 4"
+    "categoria": "Técnico em Programação de Jogos Digitais - Turma 4"
   },
   {
     "titulo": "DVLRacing",
@@ -81,22 +101,12 @@
       "desktop",
       "web"
     ],
-    "categoria": "Técnico em Jogos Digitais - Turma 4"
+    "categoria": "Técnico em Programação de Jogos Digitais - Turma 4"
   },
   {
-    "titulo": "CHRONOS",
-    "autor": "danilofilitto",
-    "capa": "https://img.itch.zone/aW1nLzE4MDE2OTQyLnBuZw==/315x250%23c/Xsj2TI.png",
-    "url": "https://danilofilitto.itch.io/chronos",
-    "plataformas": [
-      "desktop"
-    ],
-    "categoria": "Participação na BGS 2024"
-  },
-  {
-    "titulo": "overdose de glitter",
+    "titulo": "Overdose de Glitter",
     "autor": "eduardo-oliveir",
-    "capa": "https://itch.io/static/images/itchio-textless-black.svg",
+    "capa": "https://img.itch.zone/aW1nLzI5ODU4Njg0LnBuZw==/315x250%23c/6noE6h.png",
     "url": "https://eduardo-oliveir.itch.io/overdose-de-glitter",
     "plataformas": [
       "mobile",
@@ -128,5 +138,82 @@
       "web"
     ],
     "categoria": "Técnico em Multimidia - Turma 1"
+  },
+  {
+    "titulo": "Yami no Ken",
+    "autor": "rickranea",
+    "capa": "https://img.itch.zone/aW1nLzMyNDA2NjU4LnBuZw==/315x250%23c/aHZdnV.png",
+    "url": "https://rickranea.itch.io/yaminoken",
+    "plataformas": [
+      "mobile",
+      "web"
+    ],
+    "categoria": "DESENVOLVEDOR DE GAMES - Turma 1"
+  },
+  {
+    "titulo": "Última entrega",
+    "autor": "marryttk",
+    "capa": "https://img.itch.zone/aW1nLzMyNTA5NjIyLnBuZw==/315x250%23c/t5BWA0.png",
+    "url": "https://marryttk.itch.io/ultima-entrega",
+    "plataformas": [
+      "mobile",
+      "web"
+    ],
+    "categoria": "DESENVOLVEDOR DE GAMES - Turma 1"
+  },
+  {
+    "titulo": "Bugged!",
+    "autor": "jarturmd",
+    "capa": "https://img.itch.zone/aW1nLzMyNDA4Njc3LnBuZw==/315x250%23c/9n2eaV.png",
+    "url": "https://jarturmd.itch.io/bugged",
+    "plataformas": [
+      "mobile",
+      "web"
+    ],
+    "categoria": "DESENVOLVEDOR DE GAMES - Turma 1"
+  },
+  {
+    "titulo": "Puff antes de Iris",
+    "autor": "catnippy17",
+    "capa": "https://img.itch.zone/aW1nLzMyNDA4MTYyLnBuZw==/315x250%23c/9eNInn.png",
+    "url": "https://catnippy17.itch.io/puff",
+    "plataformas": [
+      "mobile",
+      "web"
+    ],
+    "categoria": "DESENVOLVEDOR DE GAMES - Turma 1"
+  },
+  {
+    "titulo": "Cats&Jumps",
+    "autor": "mategiuseppe",
+    "capa": "https://img.itch.zone/aW1nLzMyNDExNzEzLnBuZw==/315x250%23c/SmOmzT.png",
+    "url": "https://mategiuseppe.itch.io/catsjumps",
+    "plataformas": [
+      "mobile",
+      "web"
+    ],
+    "categoria": "DESENVOLVEDOR DE GAMES - Turma 1"
+  },
+  {
+    "titulo": "Starfall - A última  orbita",
+    "autor": "dudacoladello",
+    "capa": "https://img.itch.zone/aW1nLzMyNTA1OTU5LnBuZw==/315x250%23c/NmkcpI.png",
+    "url": "https://dudacoladello.itch.io/starfall",
+    "plataformas": [
+      "mobile",
+      "web"
+    ],
+    "categoria": "DESENVOLVEDOR DE GAMES - Turma 1"
+  },
+  {
+    "titulo": "Pixel Runner",
+    "autor": "padre-gus-dev",
+    "capa": "https://img.itch.zone/aW1nLzMwOTY5MzA0LmpwZw==/315x250%23c/Wi599P.jpg",
+    "url": "https://padre-gus-dev.itch.io/pixel-runner-padre-gus-dev",
+    "plataformas": [
+      "mobile",
+      "web"
+    ],
+    "categoria": "DESENVOLVEDOR DE GAMES - Turma 1"
   }
 ]
